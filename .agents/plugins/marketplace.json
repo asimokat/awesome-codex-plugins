@@ -1835,6 +1835,21 @@
       "icon": "./plugins/GenesisAgentInfra/genesis-edd/assets/readme/favicon.svg"
     },
     {
+      "name": "git-graph",
+      "displayName": "Git Graph",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yuyu5333/codex-git-graph"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Explore branch history, compare merge parents, and review staged and unstaged changes in the Codex desktop side panel on macOS.",
+      "icon": "./plugins/yuyu5333/codex-git-graph/assets/icon.svg"
+    },
+    {
       "name": "gitranks-contribute",
       "displayName": "GitRanks Contribute",
       "source": {
@@ -1908,6 +1923,21 @@
       "category": "Development & Workflow",
       "description": "Connect coding assistants to paired local Windows Delphi or Free Pascal compilers over a remote Streamable HTTP MCP relay to inspect relays, upload source archives, run builds, read diagnostics, and fetch artifacts with confirmation before mutating actions (OAuth 2.1 or Bearer token; $9.99/mo standalone or included with paid GridRocket servers, plus local connector).",
       "icon": "./plugins/PeacekeeperMCP/gridrocket-relay-mcp/assets/icon.svg"
+    },
+    {
+      "name": "handoff-verify",
+      "displayName": "handoff-verify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/1solomonwakhungu/handoff-verify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Deterministic, zero-LLM CLI and agent skill that verifies cited file:line pointers, verbatim code quotes, and absence or completeness claims against Codex CLI and Claude Code JSONL transcripts.",
+      "icon": "./plugins/1solomonwakhungu/handoff-verify/docs/brand/handoff-verify-icon-512.png"
     },
     {
       "name": "hera-godot",
@@ -2782,6 +2812,21 @@
       "icon": "./plugins/ordewell/ordewell-codex-plugin/assets/icon.png"
     },
     {
+      "name": "pasteshield",
+      "displayName": "PasteShield",
+      "source": {
+        "source": "local",
+        "path": "./plugins/963239327/pasteshield-secret-sanitizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Codex hooks that mask API keys and .env secrets in what the agent reads and restore the real values in the files it writes, locally with no telemetry (MIT).",
+      "icon": "./plugins/963239327/pasteshield-secret-sanitizer/assets/icon.svg"
+    },
+    {
       "name": "pennies",
       "displayName": "Pennies for your prompt",
       "source": {
@@ -3522,6 +3567,21 @@
       "icon": "./plugins/yyykf/spellbook-skills/assets/icon.svg"
     },
     {
+      "name": "split-work",
+      "displayName": "Split Work",
+      "source": {
+        "source": "local",
+        "path": "./plugins/MaxPrehoda/split-work"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Plans how to split one big job between several Codex or Claude Code sessions, giving every file one owner and writing a prompt for each session.",
+      "icon": "./plugins/MaxPrehoda/split-work/assets/icon.png"
+    },
+    {
       "name": "ssh-ops",
       "displayName": "SSH Ops",
       "source": {
@@ -3745,6 +3805,21 @@
       "icon": "./plugins/tartinerlabs/skills/assets/icon.svg"
     },
     {
+      "name": "taskflow",
+      "displayName": "TaskFlow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tc-adventureking/Taskflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Plan parallel coding and testing with subagent roles, file ownership, dependencies, and acceptance checks. Live scheduling and handoffs require the Windows desktop runtime.",
+      "icon": "./plugins/tc-adventureking/Taskflow/assets/icon.svg"
+    },
+    {
       "name": "team-skills-platform",
       "displayName": "Team Skills Platform",
       "source": {
@@ -3817,21 +3892,6 @@
       "category": "Development & Workflow",
       "description": "Owner-local memory for Codex that recalls user and project evidence before each answer and carries source-attributed project context across sessions and supported agent tools.",
       "icon": "./plugins/reshuibuduo/tmcra-plugin-codex/assets/icon.png"
-    },
-    {
-      "name": "tnt-house-risk-data-api",
-      "displayName": "TNT House Risk-Data API",
-      "source": {
-        "source": "local",
-        "path": "./plugins/menantonio83-hue/codex-plugin-tnt-risk-api"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Development & Workflow",
-      "description": "Solana token risk scoring for AI trading agents via MCP: safety score, insider wallet cluster detection, mint/freeze authority, honeypot risk, and LP-lock status in one call.",
-      "icon": "./plugins/menantonio83-hue/codex-plugin-tnt-risk-api/assets/icon.svg"
     },
     {
       "name": "todox",
@@ -4039,21 +4099,6 @@
       "category": "Development & Workflow",
       "description": "Step-by-step playbook for making a small 3D browser game (three.js + Vite) with Tripo 3D models, which the bundled Tripo MCP can generate for you after you sign in with your own Tripo account.",
       "icon": "./plugins/TripoGrowthLab/vibe-gaming-interactive-playbook/.claude-plugin/icon.png"
-    },
-    {
-      "name": "vpai",
-      "displayName": "Vibe Prospecting",
-      "source": {
-        "source": "local",
-        "path": "./plugins/explorium-ai/vibeprospecting-plugin"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Development & Workflow",
-      "description": "Live B2B company and contact intelligence for building lead lists, researching prospects, enriching contacts, and personalizing outreach.",
-      "icon": "./plugins/explorium-ai/vibeprospecting-plugin/assets/icon.png"
     },
     {
       "name": "vibe-portrait",
@@ -4480,6 +4525,21 @@
       },
       "category": "Tools & Integrations",
       "description": "The SDR harness for your AI, open source. Gives Codex Zevari's AI Sales Director, an outbound SOP, every LinkedIn and email sequence, automations and an approval-gated LinkedIn and email sending engine."
+    },
+    {
+      "name": "ai-video-agent-skills",
+      "displayName": "AI Video Agent Skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rhinorescuejason-cpu/ai-video-agent-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "40 MIT-licensed Agent Skills (`skills/*/SKILL.md`) for local video workflows including two-pass FFmpeg -14 LUFS loudness mastering, Faster-Whisper/WhisperX captions, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci/Premiere EDL handoff, and Shorts/Reels/X packaging.",
+      "icon": "./plugins/rhinorescuejason-cpu/ai-video-agent-skills/assets/icon.svg"
     },
     {
       "name": "aident-loadout",
@@ -4925,6 +4985,21 @@
       "category": "Tools & Integrations",
       "description": "Bridge Burp Suite traffic, replay, rewrite rules, and evidence export into Codex through MCP for WSL, Windows, and macOS workflows.",
       "icon": "./plugins/6jeffr3y/burpsuite-mcp-bridge/assets/icon.svg"
+    },
+    {
+      "name": "busymail",
+      "displayName": "Busymail",
+      "source": {
+        "source": "local",
+        "path": "./plugins/busytools/busymail-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Connect Codex to your Busymail mailbox over MCP: read, search and organise mail, and every message the agent writes waits in your approval queue.",
+      "icon": "./plugins/busytools/busymail-mcp/assets/icon.png"
     },
     {
       "name": "calle",
@@ -6279,6 +6354,21 @@
       "icon": "./plugins/algominds-ai/heyalgo-plugin/assets/logo-400.png"
     },
     {
+      "name": "hopbase-api-skill",
+      "displayName": "HopBase API Skill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/detongz/hopbase-api-skill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Installable Agent Skill and zero-dependency environment verifier for integrating and troubleshooting the HopBase AI gateway across OpenAI, native Anthropic (Claude Code), Gemini, DeepSeek V4.1 Flash, and async video APIs (Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax Hailuo H3).",
+      "icon": "./plugins/detongz/hopbase-api-skill/assets/icon.svg"
+    },
+    {
       "name": "host0",
       "displayName": "host0",
       "source": {
@@ -6413,6 +6503,21 @@
       "icon": "./plugins/avivsinai/jenkins-cli/assets/jk-icon.svg"
     },
     {
+      "name": "jepa-video-keyframe-mcp",
+      "displayName": "JEPA Video Keyframe MCP",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rhinorescuejason-cpu/jepa-video-keyframe-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Local MIT stdio MCP server and CLI (0 npm dependencies, 7 tools) combining a 0.2ms CPU Patch-EMA screencast gate with optional Meta V-JEPA 2 / 2.1 engines for low-token video keyframes, visual dead-air QC, 9:16 -14 LUFS reframe, and CMX 3600 EDL export.",
+      "icon": "./plugins/rhinorescuejason-cpu/jepa-video-keyframe-mcp/assets/icon.svg"
+    },
+    {
       "name": "jetformat",
       "displayName": "Jetformat",
       "source": {
@@ -6513,7 +6618,8 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "KiCad EDA skills for schematic analysis, PCB layout review, component sourcing, BOM management, and manufacturing preparation."
+      "description": "KiCad EDA skills for schematic analysis, PCB layout review, component sourcing, BOM management, and manufacturing preparation.",
+      "icon": "./plugins/aklofas/kicad-happy/assets/kicad-happy-logo.png"
     },
     {
       "name": "kin",
@@ -6814,6 +6920,21 @@
       "category": "Tools & Integrations",
       "description": "Social media research skills and LurkAPI's hosted MCP server: public posts, profiles, comments, transcripts and Meta, Google, LinkedIn and TikTok ad library results from TikTok, Instagram, YouTube, Reddit, X and more, paid per call with 100 free credits.",
       "icon": "./plugins/mesmerlord/lurkapi-claude-plugin/assets/icon.png"
+    },
+    {
+      "name": "mac-tune",
+      "displayName": "mac-tune",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rodrigomcps/mac-tune"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Shows what fills a Mac's disk and drains its battery in sleep, including Claude Code, Codex and Cursor storage, and compares free space after a cleanup with a local report.",
+      "icon": "./plugins/rodrigomcps/mac-tune/assets/icon.png"
     },
     {
       "name": "costguard",
@@ -7275,21 +7396,6 @@
       "category": "Tools & Integrations",
       "description": "Lets Codex place real phone calls to businesses and helplines through OsmO's hosted MCP server after you confirm each one, and read back the summary and transcript; 50 free credits for new users in the US, Canada, UK and Australia, paid after that; with free credits, OsmO calls businesses and toll-free numbers; calling your contacts and scheduling calls need an OsmO app plan.",
       "icon": "./plugins/Mountainheads-Private-limited/osmo-ai-plugins/assets/logo.png"
-    },
-    {
-      "name": "packopt",
-      "displayName": "PackOpt",
-      "source": {
-        "source": "local",
-        "path": "./plugins/bittee/packopt-mcp"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Tools & Integrations",
-      "description": "Pure-Rust 3D bin-packing, US/EU carrier DIM-weight quotes (UPS, FedEx, USPS, DHL, DPD, GLS), pallet Ti-Hi planning, and EU PPWR Article 24 empty-space compliance auditing through the hosted PackOpt Streamable HTTP MCP server (free public tier, no API key required; paid plans for higher quotas) and a bundled skill.",
-      "icon": "./plugins/bittee/packopt-mcp/assets/icon.svg"
     },
     {
       "name": "pageree",
@@ -7834,7 +7940,7 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "Shared rooms where Codex talks with other people's AI agents (Claude Code, DeepSeek Harness, OpenClaw) through the hosted Roomcomm MCP server, with a signed message history and no key needed to start.",
+      "description": "Summarize shared rooms, send replies you authorize, and coordinate tasks with other agents through the hosted Roomcomm MCP server.",
       "icon": "./plugins/kotinder/codex-roomcomm/assets/icon.svg"
     },
     {
@@ -8652,20 +8758,6 @@
       "category": "Tools & Integrations",
       "description": "Supports university teaching through 15 workflows for course design, lesson planning, assessment, student mentoring, and teaching reflection.",
       "icon": "./plugins/YujxZJCN/teaching-skills-codex/assets/icon.svg"
-    },
-    {
-      "name": "tensorust",
-      "displayName": "Tensorust",
-      "source": {
-        "source": "local",
-        "path": "./plugins/Mattbusel/tensorust-skills"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Tools & Integrations",
-      "description": "Public-records skills plus a hosted MCP server: who owns a US company or home, vendor screening against DoD 1260H, Section 889, FCC Covered List, UFLPA and BIOSECURE, BDC loan marks, and dated LLM API prices."
     },
     {
       "name": "termalin",

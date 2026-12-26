@@ -31,10 +31,11 @@ a usage or duration figure, and keep that section as the runtime wrote it**: you
 own token counts from inside the conversation, and a number you infer would be a guess wearing a
 measurement's clothes.
 
-The runtime also keeps a What ran section at the receipt's foot: the commands the host reported for
-the item, grouped, with how each ended. Leave it as the runtime wrote it, and write Verification in
-your own words as before: name a command in backticks with the result you saw, since a line that
-says a command passed when it was last seen failing is shown to the owner as a contradiction.
+With `receipts.evidence.commands` on, the runtime also lists the commands the host reported for the item
+on `commands.md` in its evidence folder, and links it at the receipt's foot. Leave both as the runtime
+wrote them. Either way, write Verification in your own words as before: name a command in backticks with
+the result you saw, since a line that says a command passed when it was last seen failing is shown to
+the owner as a contradiction.
 
 The item being charged is the open item whose receipt you wrote last. Setting an item aside for
 another is therefore just writing the other item's receipt when you start on it, and writing this

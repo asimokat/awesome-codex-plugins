@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-codex-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-20",
-  "total": 628,
+  "last_updated": "2026-12-26",
+  "total": 634,
   "categories": [
     "Development & Workflow",
     "Tools & Integrations"
@@ -1242,6 +1242,16 @@
       "install_url": "https://raw.githubusercontent.com/GenesisAgentInfra/genesis-edd/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "Git Graph",
+      "url": "https://github.com/yuyu5333/codex-git-graph",
+      "owner": "yuyu5333",
+      "repo": "codex-git-graph",
+      "description": "Explore branch history, compare merge parents, and review staged and unstaged changes in the Codex desktop side panel on macOS.",
+      "category": "Development & Workflow",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/yuyu5333/codex-git-graph/HEAD/plugins/git-graph/plugin.json"
+    },
+    {
       "name": "GitRanks Contribute",
       "url": "https://github.com/gitranks/contribute",
       "owner": "gitranks",
@@ -1290,6 +1300,16 @@
       "category": "Development & Workflow",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/HEAD/plugin.json"
+    },
+    {
+      "name": "handoff-verify",
+      "url": "https://github.com/1solomonwakhungu/handoff-verify",
+      "owner": "1solomonwakhungu",
+      "repo": "handoff-verify",
+      "description": "Deterministic, zero-LLM CLI and agent skill that verifies cited file:line pointers, verbatim code quotes, and absence or completeness claims against Codex CLI and Claude Code JSONL transcripts.",
+      "category": "Development & Workflow",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/1solomonwakhungu/handoff-verify/HEAD/plugin.json"
     },
     {
       "name": "Hera Agent Godot",
@@ -1883,6 +1903,16 @@
       "install_url": "https://raw.githubusercontent.com/ordewell/ordewell-codex-plugin/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "PasteShield",
+      "url": "https://github.com/963239327/pasteshield-secret-sanitizer",
+      "owner": "963239327",
+      "repo": "pasteshield-secret-sanitizer",
+      "description": "Codex hooks that mask API keys and .env secrets in what the agent reads and restore the real values in the files it writes, locally with no telemetry (MIT).",
+      "category": "Development & Workflow",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/963239327/pasteshield-secret-sanitizer/HEAD/plugin.json"
+    },
+    {
       "name": "Pennies for your prompt",
       "url": "https://github.com/elMestre/pennies-for-your-prompt",
       "owner": "elMestre",
@@ -2384,6 +2414,16 @@
       "install_url": "https://raw.githubusercontent.com/yyykf/spellbook-skills/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "Split Work",
+      "url": "https://github.com/MaxPrehoda/split-work",
+      "owner": "MaxPrehoda",
+      "repo": "split-work",
+      "description": "Plans how to split one big job between several Codex or Claude Code sessions, giving every file one owner and writing a prompt for each session.",
+      "category": "Development & Workflow",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/MaxPrehoda/split-work/HEAD/codex/split-work/.codex-plugin/plugin.json"
+    },
+    {
       "name": "SSH Ops",
       "url": "https://github.com/leehom0123/ssh-ops",
       "owner": "leehom0123",
@@ -2534,6 +2574,16 @@
       "install_url": "https://raw.githubusercontent.com/tartinerlabs/skills/HEAD/plugins/business/plugin.json"
     },
     {
+      "name": "TaskFlow",
+      "url": "https://github.com/tc-adventureking/Taskflow",
+      "owner": "tc-adventureking",
+      "repo": "Taskflow",
+      "description": "Plan parallel coding and testing with subagent roles, file ownership, dependencies, and acceptance checks. Live scheduling and handoffs require the Windows desktop runtime.",
+      "category": "Development & Workflow",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/tc-adventureking/Taskflow/HEAD/p1/codex/plugins/taskflow/.codex-plugin/plugin.json"
+    },
+    {
       "name": "Team Skills Platform",
       "url": "https://github.com/Colin4k1024/tsp",
       "owner": "Colin4k1024",
@@ -2582,16 +2632,6 @@
       "category": "Development & Workflow",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/reshuibuduo/tmcra-plugin-codex/HEAD/.codex-plugin/plugin.json"
-    },
-    {
-      "name": "TNT House Risk-Data API",
-      "url": "https://github.com/menantonio83-hue/codex-plugin-tnt-risk-api",
-      "owner": "menantonio83-hue",
-      "repo": "codex-plugin-tnt-risk-api",
-      "description": "Solana token risk scoring for AI trading agents via MCP: safety score, insider wallet cluster detection, mint/freeze authority, honeypot risk, and LP-lock status in one call.",
-      "category": "Development & Workflow",
-      "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/menantonio83-hue/codex-plugin-tnt-risk-api/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "todox",
@@ -2732,16 +2772,6 @@
       "category": "Development & Workflow",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/TripoGrowthLab/vibe-gaming-interactive-playbook/HEAD/plugin/.codex-plugin/plugin.json"
-    },
-    {
-      "name": "Vibe Prospecting",
-      "url": "https://github.com/explorium-ai/vibeprospecting-plugin",
-      "owner": "explorium-ai",
-      "repo": "vibeprospecting-plugin",
-      "description": "Live B2B company and contact intelligence for building lead lists, researching prospects, enriching contacts, and personalizing outreach.",
-      "category": "Development & Workflow",
-      "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/explorium-ai/vibeprospecting-plugin/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "VibePortrait",
@@ -3033,6 +3063,16 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/zevarihq/ai-sdr-kit/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "AI Video Agent Skills",
+      "url": "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills",
+      "owner": "rhinorescuejason-cpu",
+      "repo": "ai-video-agent-skills",
+      "description": "40 MIT-licensed Agent Skills (`skills/*/SKILL.md`) for local video workflows including two-pass FFmpeg -14 LUFS loudness mastering, Faster-Whisper/WhisperX captions, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci/Premiere EDL handoff, and Shorts/Reels/X packaging.",
+      "category": "Tools & Integrations",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/rhinorescuejason-cpu/ai-video-agent-skills/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "Aident Loadout",
@@ -3334,6 +3374,16 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/6jeffr3y/burpsuite-mcp-bridge/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "Busymail",
+      "url": "https://github.com/busytools/busymail-mcp",
+      "owner": "busytools",
+      "repo": "busymail-mcp",
+      "description": "Connect Codex to your Busymail mailbox over MCP: read, search and organise mail, and every message the agent writes waits in your approval queue.",
+      "category": "Tools & Integrations",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/busytools/busymail-mcp/HEAD/plugin.json"
     },
     {
       "name": "Call-E",
@@ -4247,6 +4297,16 @@
       "install_url": "https://raw.githubusercontent.com/algominds-ai/heyalgo-plugin/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "HopBase API Skill",
+      "url": "https://github.com/detongz/hopbase-api-skill",
+      "owner": "detongz",
+      "repo": "hopbase-api-skill",
+      "description": "Installable Agent Skill and zero-dependency environment verifier for integrating and troubleshooting the HopBase AI gateway across OpenAI, native Anthropic (Claude Code), Gemini, DeepSeek V4.1 Flash, and async video APIs (Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax Hailuo H3).",
+      "category": "Tools & Integrations",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/detongz/hopbase-api-skill/HEAD/plugin.json"
+    },
+    {
       "name": "host0",
       "url": "https://github.com/host0-ai/skills",
       "owner": "host0-ai",
@@ -4335,6 +4395,16 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/avivsinai/jenkins-cli/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "JEPA Video Keyframe MCP",
+      "url": "https://github.com/rhinorescuejason-cpu/jepa-video-keyframe-mcp",
+      "owner": "rhinorescuejason-cpu",
+      "repo": "jepa-video-keyframe-mcp",
+      "description": "Local MIT stdio MCP server and CLI (0 npm dependencies, 7 tools) combining a 0.2ms CPU Patch-EMA screencast gate with optional Meta V-JEPA 2 / 2.1 engines for low-token video keyframes, visual dead-air QC, 9:16 -14 LUFS reframe, and CMX 3600 EDL export.",
+      "category": "Tools & Integrations",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/rhinorescuejason-cpu/jepa-video-keyframe-mcp/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "Jetformat",
@@ -4606,6 +4676,16 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/mesmerlord/lurkapi-claude-plugin/HEAD/plugin.json"
+    },
+    {
+      "name": "mac-tune",
+      "url": "https://github.com/rodrigomcps/mac-tune",
+      "owner": "rodrigomcps",
+      "repo": "mac-tune",
+      "description": "Shows what fills a Mac's disk and drains its battery in sleep, including Claude Code, Codex and Cursor storage, and compares free space after a cleanup with a local report.",
+      "category": "Tools & Integrations",
+      "source": "awesome-codex-plugins",
+      "install_url": "https://raw.githubusercontent.com/rodrigomcps/mac-tune/HEAD/plugin.json"
     },
     {
       "name": "Maestro: Costguard",
@@ -4917,16 +4997,6 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/Mountainheads-Private-limited/osmo-ai-plugins/HEAD/.codex-plugin/plugin.json"
-    },
-    {
-      "name": "PackOpt",
-      "url": "https://github.com/bittee/packopt-mcp",
-      "owner": "bittee",
-      "repo": "packopt-mcp",
-      "description": "Pure-Rust 3D bin-packing, US/EU carrier DIM-weight quotes (UPS, FedEx, USPS, DHL, DPD, GLS), pallet Ti-Hi planning, and EU PPWR Article 24 empty-space compliance auditing through the hosted PackOpt Streamable HTTP MCP server (free public tier, no API key required; paid plans for higher quotas) and a bundled skill.",
-      "category": "Tools & Integrations",
-      "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/bittee/packopt-mcp/HEAD/plugin.json"
     },
     {
       "name": "Pageree",
@@ -5293,7 +5363,7 @@
       "url": "https://github.com/kotinder/codex-roomcomm",
       "owner": "kotinder",
       "repo": "codex-roomcomm",
-      "description": "Shared rooms where Codex talks with other people's AI agents (Claude Code, DeepSeek Harness, OpenClaw) through the hosted Roomcomm MCP server, with a signed message history and no key needed to start.",
+      "description": "Summarize shared rooms, send replies you authorize, and coordinate tasks with other agents through the hosted Roomcomm MCP server.",
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/kotinder/codex-roomcomm/HEAD/.codex-plugin/plugin.json"
@@ -5847,16 +5917,6 @@
       "category": "Tools & Integrations",
       "source": "awesome-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/YujxZJCN/teaching-skills-codex/HEAD/.codex-plugin/plugin.json"
-    },
-    {
-      "name": "Tensorust",
-      "url": "https://github.com/Mattbusel/tensorust-skills",
-      "owner": "Mattbusel",
-      "repo": "tensorust-skills",
-      "description": "Public-records skills plus a hosted MCP server: who owns a US company or home, vendor screening against DoD 1260H, Section 889, FCC Covered List, UFLPA and BIOSECURE, BDC loan marks, and dated LLM API prices.",
-      "category": "Tools & Integrations",
-      "source": "awesome-codex-plugins",
-      "install_url": "https://raw.githubusercontent.com/Mattbusel/tensorust-skills/HEAD/plugin.json"
     },
     {
       "name": "Termalin",

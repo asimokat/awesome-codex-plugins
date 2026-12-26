@@ -1,14 +1,14 @@
 ---
 name: dataxapi-instagram
-description: "Public Instagram data through DataXAPI: posts, hashtags, users, comments, reels, locations. 18 endpoints, $0.0011 to $0.0040 a call, a failed call is free. Use when the user asks about Instagram content, accounts, comments or trends, or gives a Instagram link, ID or account name. 通过 DataXAPI 取Instagram的公开数据：帖子、话题、用户、评论、reels、locations。18 个接口，一次 $0.0011 到 $0.0040，失败不收费。用户问到Instagram的内容、账号、评论或热点，或给出Instagram的链接、编号、账号名时使用。"
+description: "Public Instagram data through DataXAPI: posts, hashtags, users, comments, reels, locations. 21 endpoints, from $0.0011 a call, a failed call is free. Use when the user asks about Instagram content, accounts, comments or trends, or gives a Instagram link, ID or account name. 通过 DataXAPI 取Instagram的公开数据：帖子、话题、用户、评论、reels、locations。21 个接口，一次 $0.0011 起，失败不收费。用户问到Instagram的内容、账号、评论或热点，或给出Instagram的链接、编号、账号名时使用。"
 metadata: {"openclaw":{"primaryEnv":"DATAXAPI_API_KEY","envVars":[{"name":"DATAXAPI_API_KEY","required":false,"description":"DataXAPI API key. Needed to make calls; finding endpoints and reading prices work without it."}],"requires":{"anyBins":["dataxapi","npx"]},"homepage":"https://dataxapi.com"}}
 ---
 
 # Instagram数据 API · Instagram data API · DataXAPI
 
-**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 18 Instagram endpoints, $0.0011 to $0.0040 a call, each at its own price (listed below). No Instagram account, cookie or login: one DataXAPI key.
+**Pay per call, no subscription. A call that ends in an error is not charged.** 按次付费，不用订阅；出错不收费。 21 Instagram endpoints, from $0.0011 a call, each at its own price (listed below). No Instagram account, cookie or login: one DataXAPI key.
 
-DataXAPI returns public Instagram data (Instagram的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 18 Instagram endpoints with their prices and the questions each one answers. It was generated from catalog revision 19eb75f301ff1b75.
+DataXAPI returns public Instagram data (Instagram的公开数据) in one response shape, paid per call from a prepaid balance. This skill lists all 21 Instagram endpoints with their prices and the questions each one answers. It was generated from catalog revision 3e91a9267e4d952f.
 
 What one call returns: `instagram.users.get` with `username=nasa`, a recorded answer (one object; names, text, IDs and links are stand-ins, the figures are as recorded).
 
@@ -84,7 +84,7 @@ curl -G "https://api.dataxapi.com/v1/instagram/users/get" \
 | Capability ID | Name | Returns | Price | A page |
 | --- | --- | --- | --- | --- |
 | `instagram.comments.replies.list` | Instagram comment replies (Instagram 评论回复) | Get a page of the replies to an Instagram comment, by the comment's ID and its post's shortcode: text, replier, time posted. | $0.002 per call | up to 15 |
-| `instagram.hashtags.posts.list` | Instagram hashtag posts (Instagram 话题帖子) | Get a page of the newest Instagram posts under a hashtag, by its name, about 33 a page: caption, author's ID, like and comment counts, time posted, image. | $0.002 per call | up to 35 |
+| `instagram.hashtags.posts.list` | Instagram hashtag posts (Instagram 话题帖子) | Get a page of the Instagram posts under a hashtag, by its name, about 15 a page, new posts and earlier popular ones together: caption, author's ID, like and comment counts, time posted, image. | $0.002 per call | up to 35 |
 | `instagram.posts.comments.list` | Instagram post comments (Instagram 帖子评论) | Get a page of comments on an Instagram post or reel by shortcode or link, about 15 a page, newest first: text, commenter, likes, time posted. | $0.002 per call | up to 15 |
 | `instagram.posts.get` | Instagram post detail (Instagram 帖子详情) | Get one Instagram post or reel by shortcode or link: caption, author, like, comment and play counts, and image and video addresses. | $0.002 per call | one object |
 | `instagram.posts.transcript.get` | Instagram video transcript (Instagram 视频字幕) | Get what is said in an Instagram reel or video post by shortcode or link, as one text; videos up to two minutes long. | $0.002 per call | one object |
@@ -101,6 +101,9 @@ curl -G "https://api.dataxapi.com/v1/instagram/users/get" \
 | `instagram.locations.get` | Instagram location (Instagram 地点详情) | Get an Instagram location, the page that gathers the posts tagged at a place, by its ID or the page's link: name, kind of place, latitude and longitude, number of posts tagged there. | $0.002 per call | one object |
 | `instagram.locations.posts.list` | Instagram location posts (Instagram 地点下的帖子) | Get a page of the posts tagged at an Instagram location, by its ID or the page's link, top or newest first: caption, poster, likes and comments, time posted, picture, a reel's video address, hashtags, and the place each post is tagged at. About 60 a page newest first and about 25 top, with more pages behind a cursor. | $0.002 per call | up to 63 |
 | `instagram.posts.media.get` | Instagram video and photo downloader (Instagram 视频和图片下载地址) | Give an Instagram post or reel by shortcode or link and get the address of every file it has: the video and its still, or each picture and video of a carousel, numbered in order, with width, height and when each address expires; once they have, another call gives new ones. | $0.002 per call | one object |
+| `instagram.hashtags.search` | Instagram hashtag posts by date (Instagram 话题帖子搜索（按时间）) | Search Instagram posts and Reels under a hashtag from the last day, week, month or year: caption, author, likes and comments. | $0.0025 per call | up to 10 |
+| `instagram.users.history.get` | Instagram account history (Instagram 账号注册时间和改名次数) | Check when an Instagram account was created, its country and how many times it changed its username. | $0.0015 per call | one object |
+| `instagram.users.batch.get` | Instagram profiles in bulk (Instagram 批量账号资料) | Look up up to 20 profiles with an outcome per input. Pay per distinct profile delivered, subject to a minimum. Some profiles may be up to two hours old. | $0.00115 per item returned, at least $0.0015 and at most $0.023 per call | one object |
 
 Each endpoint's whole contract (parameters, fields, a recorded response) is its page: https://dataxapi.com/apis/instagram/?ref=skills-dataxapi-instagram, one link per endpoint. To read it here, take its Markdown version, https://dataxapi.com/apis/instagram.md, which links each endpoint's.
 
